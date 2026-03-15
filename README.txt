@@ -1,0 +1,1 @@
+Deploy this backend to Render. Use build command: pip install -r requirements.txt . Use start command: uvicorn main:app --host 0.0.0.0 --port $PORT .
